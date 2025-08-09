@@ -1,0 +1,215 @@
+{
+	"info": {
+		"_postman_id": "92a23e7d-8044-47c6-b90d-3cb4ba8eb2d7",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47470735"
+	},
+	"item": [
+		{
+			"name": "School Management API",
+			"item": [
+				{
+					"name": "Add Request",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"url": {
+									"raw": "https://college-53qo.onrender.com/addSchool",
+									"protocol": "https",
+									"host": [
+										"college-53qo",
+										"onrender",
+										"com"
+									],
+									"path": [
+										"addSchool"
+									]
+								}
+							},
+							"status": "ok",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Sat, 09 Aug 2025 19:25:26 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "142"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "access-control-allow-origin",
+									"value": "*"
+								},
+								{
+									"key": "Content-Encoding",
+									"value": "br"
+								},
+								{
+									"key": "etag",
+									"value": "W/\"14b-wwS+2roH3b9nKC0u5iIOkhu+IxE\""
+								},
+								{
+									"key": "rndr-id",
+									"value": "1e62c2f5-390c-43eb"
+								},
+								{
+									"key": "vary",
+									"value": "Accept-Encoding"
+								},
+								{
+									"key": "x-powered-by",
+									"value": "Express"
+								},
+								{
+									"key": "x-render-origin-server",
+									"value": "Render"
+								},
+								{
+									"key": "cf-cache-status",
+									"value": "DYNAMIC"
+								},
+								{
+									"key": "Server",
+									"value": "cloudflare"
+								},
+								{
+									"key": "CF-RAY",
+									"value": "96c9a3b0bd087f9e-IAD"
+								},
+								{
+									"key": "alt-svc",
+									"value": "h3=\":443\"; ma=86400"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"name\": \"Delta School\",\n  \"address\": \"4th Street\",\n  \"latitude\": 12.9716,\n  \"longitude\": 77.5946\n}"
+						}
+					]
+				},
+				{
+					"name": "List School",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://college-53qo.onrender.com/listSchools?latitude=12.9716&longitude=77.5946",
+									"protocol": "https",
+									"host": [
+										"college-53qo",
+										"onrender",
+										"com"
+									],
+									"path": [
+										"listSchools"
+									],
+									"query": [
+										{
+											"key": "latitude",
+											"value": "12.9716"
+										},
+										{
+											"key": "longitude",
+											"value": "77.5946"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Date",
+									"value": "Sat, 09 Aug 2025 19:27:09 GMT"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "282"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "access-control-allow-origin",
+									"value": "*"
+								},
+								{
+									"key": "Content-Encoding",
+									"value": "br"
+								},
+								{
+									"key": "etag",
+									"value": "W/\"215-N8oybPYk8xLp63fqFQEHKsOQZVk\""
+								},
+								{
+									"key": "rndr-id",
+									"value": "b3e4b8e3-eaf7-4f8c"
+								},
+								{
+									"key": "vary",
+									"value": "Accept-Encoding"
+								},
+								{
+									"key": "x-powered-by",
+									"value": "Express"
+								},
+								{
+									"key": "x-render-origin-server",
+									"value": "Render"
+								},
+								{
+									"key": "cf-cache-status",
+									"value": "DYNAMIC"
+								},
+								{
+									"key": "Server",
+									"value": "cloudflare"
+								},
+								{
+									"key": "CF-RAY",
+									"value": "96c9a62e4dac9c1e-IAD"
+								},
+								{
+									"key": "alt-svc",
+									"value": "h3=\":443\"; ma=86400"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"items\": [\n        {\n            \"id\": 3,\n            \"name\": \"Gamma High\",\n            \"address\": \"Third Road 5\",\n            \"latitude\": 13.0827,\n            \"longitude\": 80.2707,\n            \"distanceKm\": 290.1720249530612\n        },\n        {\n            \"id\": 2,\n            \"name\": \"Beta International\",\n            \"address\": \"Second Avenue 22\",\n            \"latitude\": 19.076,\n            \"longitude\": 72.8777,\n            \"distanceKm\": 845.3183856559485\n        },\n        {\n            \"id\": 1,\n            \"name\": \"Alpha Public School\",\n            \"address\": \"Main Street 1\",\n            \"latitude\": 28.6139,\n            \"longitude\": 77.209,\n            \"distanceKm\": 1739.8021018961408\n        },\n        {\n            \"id\": 4,\n            \"name\": \"VIT\",\n            \"address\": \"Pune\",\n            \"latitude\": 65,\n            \"longitude\": 23,\n            \"distanceKm\": 7090.469544198066\n        }\n    ],\n    \"page\": 1,\n    \"limit\": 50,\n    \"total\": 4\n}"
+						}
+					]
+				}
+			]
+		}
+	]
+}
